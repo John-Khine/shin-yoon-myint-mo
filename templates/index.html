@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shin Yoon Myint Mo Design Services | Graphic Design</title>
+  <meta name="description" content="Graphic design services: logos, branding, print, packaging and social media design by Shin Yoon Myint Mo Design Services.">
+  <link rel="icon" href="{{ url_for('static', filename='images/logo.png') }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#home" class="brand" aria-label="Shin Yoon Myint Mo Design Services, home">
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Shin Yoon Myint Mo Design Services logo" class="brand-logo">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-small">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Graphic Design Studio</p>
+          <h1>Design that tells <em>your story</em> with heart and craft.</h1>
+          <p class="lead">From logos and brand identities to print and social media, we create vibrant, memorable visuals that help your business stand out.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn">Start a Project</a>
+            <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+          </div>
+          <ul class="stats">
+            <li><strong>150+</strong><span>Projects delivered</span></li>
+            <li><strong>80+</strong><span>Happy clients</span></li>
+            <li><strong>5★</strong><span>Average rating</span></li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Illustrated child in traditional dress in front of snowy mountains">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Services built around your brand</h2>
+          <p>Every project starts with listening. Choose a single service or a complete package.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">✦</div>
+            <h3>Logo Design</h3>
+            <p>Distinctive logos and marks with multiple concepts, revisions and a full file package.</p>
+          </article>
+          <article class="card">
+            <div class="icon">◈</div>
+            <h3>Brand Identity</h3>
+            <p>Colour palettes, typography, guidelines and stationery for a consistent look everywhere.</p>
+          </article>
+          <article class="card">
+            <div class="icon">▤</div>
+            <h3>Print Design</h3>
+            <p>Brochures, flyers, posters, banners and business cards, prepared and ready to print.</p>
+          </article>
+          <article class="card">
+            <div class="icon">❖</div>
+            <h3>Packaging &amp; Labels</h3>
+            <p>Eye-catching packaging that protects your product and sells it on the shelf.</p>
+          </article>
+          <article class="card">
+            <div class="icon">◐</div>
+            <h3>Social Media Design</h3>
+            <p>Templates, post series, covers and ads that keep your feed polished and on brand.</p>
+          </article>
+          <article class="card">
+            <div class="icon">✎</div>
+            <h3>Illustration</h3>
+            <p>Custom characters and illustrations inspired by culture, nature and your story.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section section-alt" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Selected work</h2>
+          <div class="filters" role="tablist">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="logo">Logos</button>
+            <button class="filter" data-filter="print">Print</button>
+            <button class="filter" data-filter="social">Social</button>
+          </div>
+        </div>
+        <div class="grid">
+          <figure class="work" data-cat="logo"><div class="thumb t1"><span>Logo</span></div><figcaption>Mountain Tea Co.<small>Logo &amp; identity</small></figcaption></figure>
+          <figure class="work" data-cat="print"><div class="thumb t2"><span>Print</span></div><figcaption>Harvest Festival Poster<small>Poster design</small></figcaption></figure>
+          <figure class="work" data-cat="social"><div class="thumb t3"><span>Social</span></div><figcaption>Bloom Bakery<small>Instagram campaign</small></figcaption></figure>
+          <figure class="work" data-cat="logo"><div class="thumb t4"><span>Logo</span></div><figcaption>Golden Path Travel<small>Logo design</small></figcaption></figure>
+          <figure class="work" data-cat="print"><div class="thumb t5"><span>Print</span></div><figcaption>Annual Report<small>Editorial layout</small></figcaption></figure>
+          <figure class="work" data-cat="social"><div class="thumb t6"><span>Social</span></div><figcaption>Kids Learn Studio<small>Social templates</small></figcaption></figure>
+        </div>
+        <p class="note">Replace these placeholders with your own project images (see <code>static/css/styles.css</code>).</p>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>A simple, collaborative process</h2>
+        </div>
+        <ol class="steps">
+          <li><span>01</span><h3>Discover</h3><p>We learn about your goals, audience and style.</p></li>
+          <li><span>02</span><h3>Concept</h3><p>Initial ideas and directions are shared for feedback.</p></li>
+          <li><span>03</span><h3>Refine</h3><p>We polish your favourite concept through revisions.</p></li>
+          <li><span>04</span><h3>Deliver</h3><p>You receive final files for print and digital use.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section-alt" id="about">
+      <div class="container about">
+        <div class="about-img">
+          <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Shin Yoon Myint Mo Design Services mascot">
+        </div>
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2>Colour, culture and care in every project</h2>
+          <p>Shin Yoon Myint Mo Design Services is a graphic design studio that blends traditional richness with clean, modern design. Like our logo, with its warm patterns, jewel tones and bright mountain skies, we believe good design should feel welcoming and unforgettable.</p>
+          <p>Whether you are launching a new brand or refreshing an existing one, we work closely with you to deliver designs that are thoughtful, on time and built to last.</p>
+          <ul class="checks">
+            <li>Friendly, clear communication</li>
+            <li>Unlimited-style revisions on agreed packages</li>
+            <li>Print-ready and web-ready files</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Kind words</p><h2>What clients say</h2></div>
+        <div class="cards three">
+          <blockquote class="card quote"><p>"Our new logo captured exactly who we are. Fast, friendly and beautifully done."</p><cite>Sample Client A</cite></blockquote>
+          <blockquote class="card quote"><p>"The brand guidelines made everything across our shop look consistent."</p><cite>Sample Client B</cite></blockquote>
+          <blockquote class="card quote"><p>"Wonderful illustrations and great communication from start to finish."</p><cite>Sample Client C</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow light">Contact</p>
+          <h2>Let's create something beautiful</h2>
+          <p>Tell us about your project and we'll reply within one business day.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>Phone:</strong> +00 000 000 000</li>
+            <li><strong>Hours:</strong> Mon to Fri, 9:00 to 17:00</li>
+          </ul>
+        </div>
+        <form id="contact-form" class="form" action="{{ url_for('contact') }}" method="post" novalidate>
+          <label>Name
+            <input type="text" name="name" required placeholder="Your name">
+          </label>
+          <label>Email
+            <input type="email" name="email" required placeholder="you@example.com">
+          </label>
+          <label>Service
+            <select name="service">
+              <option>Logo Design</option>
+              <option>Brand Identity</option>
+              <option>Print Design</option>
+              <option>Packaging &amp; Labels</option>
+              <option>Social Media Design</option>
+              <option>Illustration</option>
+            </select>
+          </label>
+          <label>Project details
+            <textarea name="message" rows="4" required placeholder="Tell us about your project..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-gold">Send Message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="" class="foot-logo">
+      <p>&copy; {{ year }} Shin Yoon Myint Mo Design Services. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
